@@ -1,0 +1,28 @@
+{
+ "type": "1к",
+ "cover": "ОДНУШКА",
+ "title": "1-К КВАРТИРА",
+ "name": "ул. Космонавтов 42Б",
+ "price": "33.000",
+ "ku": true,
+ "deposit": "15.000₽",
+ "commission": "от 70%",
+ "floor": "4",
+ "area": "",
+ "object": "65496",
+ "pets": "",
+ "address": "",
+ "district": "Советский",
+ "photos": [
+  "https://cdn4.telesco.pe/file/MarXPTo3AuQkU-dUyq0CZt93hHoOQ2Ga2Ya1iqoZjh56GhSZQCy_OPTp9WKPL0UXtnK9gZiCFDGmJtL_aQFLtf7NlzO74Z4TEGlP1NMvebl7IkKmNv2LdvWQCabjJcJ78lhv_Q9k_Pm7euGDZWR0vxOwxEjAn2WxkxhdwwzAIJEqPa2_4y4GKBPh5Rub0ETlySTxmV8G41uJtCRNlwzXV45XoU6QL2eZ245N6upxh6q6dzF4V2oWqte7tHH7Oys0VJeuT4kPsKcl7Aggo0xK-dGE2BB0iSwIxpapChW2L2iw7HlYlxiN9BhL-VQYDCWX-VneVC1RV7MTwTXfFpPlgg.jpg",
+  "https://cdn4.telesco.pe/file/iFw-zIfVAYChdLMw1AjLRGvBxfq7dokOpqudebouDEkOICPNsawuBHUrYlpVy3ai2R3rlu05DCi5Fknmpd7p5Jc43jcHPPPFQpo6OkiEo22ijf5DFRXLZiMTeNAhn0M42Vqo6ZPbCnuV_NCTjbA8hMpWCfVtjcpDhBGH1sHSJjlwmkKmiH2oN-H8HKU71AeWpi0InWhZQ6H55aiJfplaGDgWrjnkvcCg6avfuRzqFl8p2IJyl_4reTRZSsQ0Eker_fCpkDuu-EAIk4YoEOBDVnPYElI6x75AkaVnk3A9iYEDqQNlcxmTSS1062QXRKTv3B2_JG9ss1UqZXP9itjP-w.jpg",
+  "https://cdn4.telesco.pe/file/fqiAZp3wx7wAho08XvAClx9Ej6j-4oWyqXVtM6-oaTZZopud3MtCHBcTEDfqXan5dA0xNaSNCQ9feRZDvIaF559pXAhSC2-ZAuguYCm1Tca4lD8TCrB-PvKfpFOBrAps3Wq-dfzj2umjplg7gNpdW94pebwFW6pd8oQFgzGGrU6wtgrYOm06eUGa9DEKjx3BGv5xMJf2xKfPtCiT_aXGlucMETc_MWRU6NixBUSEuOy7rmTf-eUIk6ypHs89CGtXdGOWkUO39mIOWeOK52HKI_nA7ZcuIYeDPV1vkSHfDL5LfPfqX7sveTU9D7UoXY7Tx4G9d40R03S9HspvfXxJsw.jpg",
+  "https://cdn4.telesco.pe/file/XuWnN13xNQE5Z8N8JoUbI_ULa8UaI0cV6PuuO45h8uhqf4_4YeD9gElFGG1yISOpnwnMXp3w79IcFpo5IdqSv4jTl1zxvTPeJyBUdoHuTlcAqu_AZOcX5g-UmCaobisjnOr9FeH3DqVY7C4vQH_FJHtm4m3XdFVl1KFUv1-gROi9nbbckw00UiI0XW8HG0kXSXYsVAtg6jMUk4b0pvQ9kNwIAj0cwBIjwW13SxYZnI8wGuVabYrRuUlzxqiBetMVeOcvXfL2V3H-NKhgle51VEieaUoCOT-9F8h-_7h3t2VdWDWX2Bu_uPEtjinYZpiEBzxgsYMVo8LOPptvp-VwgQ.jpg",
+  "https://cdn4.telesco.pe/file/UUzii9Us3rs0WqGts3oFF72eIXnJmEvYzqQ6dagJJUPpeUdTlJB6hPHyYn6rhq1pJXsLpJIiLI0I7B60pjmPmALkpt5Q5EaRKHunhTLEJ6vnD2pxHOs4os7bc5_XcgovLwZ9AyVXpKfiWqGPhU6Uils1YP7J4lGKwC2bNboMWp18s1U-2IiSFvIfeRqibi858hFB1RNftSFIJubWIZ0DaBCKifPtODlzeGxmlGGyrAWGjf_liLmWxqtrKCEdaYNWIiugH_v8yUe-CBJIB4VZ6JVmbq5nqmeX_YKYmtUiTM52UFM610jHmZX_FGfTAKFlAosLt8kknfE9LmiNCz0sbg.jpg",
+  "https://cdn4.telesco.pe/file/JxIW6EuFY3G1vsUlT7Wwqu8G7DwdNh1Iva94U4D4HqVnBaBXXLkvBwxpX54bOvrnFf57PZ4LgBjY31SQ3y5XxSgXL2kL9yO7LdhomotbN8Uif80q_67gHJcNxEwOvxXEwyuFJTymRzUKXHjitKxbNgTt6tQXdwCeve0kbCn9ojJLzJOS4PSSWGy_vHw221maWGMyYndlFQQxsxxjgObKeUPm8FgnCIAWldXu_LVPP1qMc3Y-YjFo3dlyKN538RyNWXdvAT-GAkeUIJVpgSux4K5lZpd7kicyHjkwQBUtN5SKOH6LRMStxq5FhSS_eYG6wIr-p8OQO8KUmb14hhrpgw.jpg",
+  "https://cdn4.telesco.pe/file/GK0dTlHCxgLPG7Ppn0vhmnTP6LgcpdFOHKo3VC5l5voMTdZF9yGuARFziOUpx3fIBi7ClqxnilIE2LaOILST28oU7jDtz0XZ1XZ6JFJ4WPsq92v7Bsmwl_rIVVVcsnJBSn5-e9OkIbb9k7XbpLmpxym2tQnT1PzAhrKOhZwdkII1rk2eBXp_xCH2wYqY45su66PwGogxo9MsDyvVmo8FdDZuJNSX3sFgoPSNj6fORJfN8d3BL8EqMCubhGQIUUzoA4lOFimlbR7IMQ8Sie-ynp6CsFGO9pJHHWYhdRr1xN9Rlo3095htxv2CkTkx28hE6YNCHH-wzjjuMSYl79tlZw.jpg",
+  "https://cdn4.telesco.pe/file/doAyxF9i9SZMSvF_Z4_fZ1quNPWgUfeBtLCiwqVo5grp38IwnKhvot3gl2MWlADl_omqCRNs_eOVN5XMUW30pRJ-Z__Nud-8LouKrysOP37SLERE4Qqig4r7ApXORrFbQzpzJY6V0iDKdrl_yQi8aXeffR8VtTNQvOEwsqZ4D_CTxsN1zm3cjCnPBjemU7Qflv_s8aEYGf_eyPRVOsSvKBdfxrvNgkIeso-s6_jv_LRj031Wie17JYIKSJxwlXl2zF7p47D-wPOp6AVJv76RKzZEDlfbPQYl7cpzxA7KpLJ63ntjTZ3T-4NKvir2CVdlOLHtGDldQTfOsq6CpB7ApQ.jpg"
+ ],
+ "link": "https://keyby.ru/apartments/47d7bd32-e669-4e38-ab27-3a5cb4bec796",
+ "tg": "https://t.me/adresakzn/619627"
+}
