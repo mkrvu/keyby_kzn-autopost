@@ -1,0 +1,27 @@
+{
+ "type": "1к",
+ "cover": "ОДНУШКА",
+ "title": "1-К КВАРТИРА",
+ "name": "Проспект Победы 58",
+ "price": "30.000",
+ "ku": true,
+ "deposit": "10.000₽",
+ "commission": "от 70%",
+ "floor": "2",
+ "area": "34",
+ "object": "66054",
+ "pets": "можно",
+ "address": "",
+ "district": "Приволжский",
+ "photos": [
+  "https://cdn4.telesco.pe/file/KWWiZaiPj-V12j80VFcXaZHE-54gcNoGrS9NkAVt-AgnsWc6cu9WbRd8JQiqk7BVxggb7mvO41_DqC_u1xr1TzBW2rmGIB8AVR_7uuGd6l1yKa9Z9Seyi6P6tRz8Ah8wUKAaRq-RiuhgFmbcJbcl2JoCvuWJcF3wuCUtJWc6_90fnVU3DVjJK-je90HA8upuzgHXeH0TJrk2nKe1A37_k7hR8jOZbqrkALnb1CBIycIAkg-9OlMqkEndlnQwtKMXNj_CNCSLlaWPKN6sSpSdb7mRVk2nzn6loV5gCOMHOj0tCAiGHXmRyHbPKEBsXu7qaBUP7g1ILtFC7W6WdprMxg.jpg",
+  "https://cdn4.telesco.pe/file/cZElur6BEEjssHU5U1QuFKhfi_v9WVYXN2dhokU32J7vWKqKijfmHR-1odrlxow8RSpwpzymJOpKPn9BkdXQgoJgOndw9z4gLhxXhn0zxuHCZdPg6c9BWg7FL3P0ByhdQ-WXHvqTocpTZQwTP4I1Ll5LGq9WhhLbx7MJsvcjaWUpFVJ8kgvaSgLv-Gq1qM1_A3XgM27i240kEDzQAaNShJTolKRqwXKqXP7sbh09saBSWtp1Amp6stVLy7w4qE_8uduvZ3YvFuF4Ul9MT3jgTA2bDxbp7AY77J8NnMNgMi8_jm0PJeZ3JHz1IJE-LndKdrkXLK39YdJJRnvJkHzcBQ.jpg",
+  "https://cdn4.telesco.pe/file/PKDCd8COmiGn839u8NWj0QDRKoY6zBVUczMVURnkVKbLYou2fcgGsYXO5qMUDs1ZLPeowza_pe7pXM9ICqqsXluv0ZJBk7tfHa0TTScYW0NXPM5C8EqS9S2iUVRgf8VWZbl8RsMRimCHOP91IgxTDxR3MCd0QAekTFjWvTaB-ni05gQ0JgOdsoZmI-sFM5y8vlZUuboAbQqULaKYk1M28j8k5EzWVEmEU15AXwUEs0MOKZN4Wl4TfMPTr_jcrsKXUlfhYRHbR6ZcsUXzSK4eZZqygP1CM1ljpXCS2IA5Q6wfoDPN6Rcqtn7Pf9gXdEyhnFEfxC9PHVqU4fTZ5_1VCg.jpg",
+  "https://cdn4.telesco.pe/file/oJvDzllhQhTdysYJFUpHrH6cnICkY_JnSr1CYYKuKmhWY8XRUcIQSosTU9tQhnSGfW8XeIxSGCtbQbttQEGmiDzpScjykNi03SzOwecvdc7E9aJJtc_jJQJ8S20BiJseBr30pJFEyNCsQZ9mMVnTfxyzGFymX4p3T4IKMzn6n2US4FUWMWr7sYeQTVPXH-TFK7AfiLwcUicMr0OVS2qtQYNsFcANlWJ5UdX08Q0jTILrSJk_z70EJLJwUCXRtihK24axpWKe15LxODm4kW1etUgNf6FmwsTwwatnQbdo1q2NzFyNSa-otzVZQdhs91OnQ5mpeShES8oyXBjFUUmHVQ.jpg",
+  "https://cdn4.telesco.pe/file/Y0zPLhxGoWeag2qs1H1jMfDgujSNFPCecAOLC3csZ5nR-OZq98cXo12j7i3dIRk3zcoxtvrmskO_WennuVKk-6ULIyT3QmXN-4T7um5UKB6bb2qKhvWGdjtmGCkkVfLYnT4n2vO5ZA1K7lzybLymHODfNAl2N588ZVwkPv-poIIWUZFr0ElXgt9U00og-ZX3xHfLiKdW7_3BAuH7tcVKnYUzaxFjO5j5tDq7sqj0i5ZRlLLKmTisZWzBH9ppSp3aG0EJaLumIqUFQ8AzUDowTWvp178I_mxgyPVmREL2JD4-SDXxY4oAg_mghR_Ed-OWUaIrXhpO13rq-zVZHmCo8w.jpg",
+  "https://cdn4.telesco.pe/file/CSa3uOPLNCoY8cjMZ2vpNj51Jlhq_la0Q_9xnIT7zbiuR3i90KAbpD5VjQTyQwU8XZF7VajoBjDhrAgHyvZt_wdBaVFxCV0cSf5fa1WnsJ2dqW9fRKgD4TQQIWqdm-DWmEMd2lMhg8xJCNj25RKA5LAAHpZSIV7S-ReFsoy05TUm72VMWi2Xk_mSMC966yTUPWfQTHpy0VIcoAldhZao1UCBlS_FUU4ywT1iCiYAuvqQy2RpGrH4uMV1Qc9OdS1Q7P6zoe5xjXoYUWLSp4MdwXwNBsThhQM4S9pf8PO3MsXlQsSFjXxcSdxDXs5_kYYYUk08XqLdI6foXCOaCiyGfA.jpg",
+  "https://cdn4.telesco.pe/file/bCyLzqzl5d4MgyodD3UrYjldVomwNGF-Vl5GU2pireJwl9CYKVdv7K5xPADdfauWDDLHBVmJjsm-ah_7bdkeMjApAqfUGltCOY_YH1og0dRbZ6KFl6HGeeIbB_nqR0wkAHvKR7y6uxGLhkMPqSQU7sWeUvOq93B5YCDm516H3B5nmSMe8UVwR2LbvlmbdZU_0o5PyB7JjVrCJHK3mNcLZ-lqKKOFYRpUe9uy-jC_Edlfw-LrTYHQzm0kkhjBIHJfeXO34nGArBkokjE-yPlpnwaw0DtNiqNyxq9qlj2jdfZyIQ6DjDTMI6eLh5VuEGVk0qCnv6XJYGEh_4Ugp2pQFg.jpg"
+ ],
+ "link": "https://keyby.ru/apartments/7cff88e0-0f66-4c03-abe1-035c90eb3561",
+ "tg": "https://t.me/adresakzn/625138"
+}
